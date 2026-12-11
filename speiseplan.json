@@ -2,61 +2,61 @@
   "Mo.": [
     {
       "menu": "Menü 1",
-      "title": "Gemüse-Kohlroulade (17)",
-      "description": "auf Tomatensoße mit Reis"
+      "title": "Vollkorn Nudeln (17) mit Sonnenblumenhack",
+      "description": "in Zitronen -Pfeffer-Soße (vegan)"
     },
     {
       "menu": "Menü 2",
-      "title": "Putengeschnetzeltes",
-      "description": "mit Kroketten (17,19,23) und Rotkraut"
+      "title": "Farfalle-Pasta (17)",
+      "description": "mit Bolognese-Soße (Rind) und Käse (23)"
     }
   ],
   "Di.": [
     {
       "menu": "Menü 1",
-      "title": "Panini-Sandwich - 1Jahr 1Land - Italien",
-      "description": "mit Tomaten, Mozzarella, Pesto und Rucola (17,23)"
+      "title": "Cannelloni gefüllt mit Ricotta & Spinat,",
+      "description": "mit Käse überbacken (17,23)"
     },
     {
       "menu": "Menü 2",
-      "title": "Beef- oder Chicken-Burger (17)",
-      "description": "mit Kartoffel- Würfeln"
+      "title": "Christmas-Turkey, Stuffing & Gravy",
+      "description": "mit Kartoffel-Püree (23) und Rosenkohl"
     }
   ],
   "Mi.": [
     {
       "menu": "Menü 1",
-      "title": "Kartoffelsuppe",
-      "description": "mit Gemüsebällchen (23) und Brot (17)"
+      "title": "Rührei",
+      "description": "mit Spinat und Kartoffeln (19,23)"
     },
     {
       "menu": "Menü 2",
-      "title": "Apfelstrudel",
-      "description": "mit Vanillesoße (17,23)"
+      "title": "Erbsen -Eintopf",
+      "description": "mit Gemüse, Kartoffeln und Brot  (17)"
     }
   ],
   "Do.": [
     {
       "menu": "Menü 1",
-      "title": "Gnocchi (17)",
-      "description": "Gemüsepfanne mit Ajvar Dip"
+      "title": "Grünkohlauflauf (23)",
+      "description": "mit Kartoffeln, mit Bergkäse überbacken"
     },
     {
       "menu": "Menü 2",
-      "title": "Tortellini Carne /Veggie",
-      "description": "mit Tomatensoße und Käse (17,23)"
+      "title": "Schweine/ Hirsch-Gulasch",
+      "description": "mit Spätzle (17,19) und Grüne Bohnen"
     }
   ],
   "Fr.": [
     {
       "menu": "Menü 1",
-      "title": "Gemüse-Nuggets (17)",
-      "description": "mit Kartoffeln und Kräutersoße (23)"
+      "title": "Winter -Gemüse-Bowl (17,23) mit Rote-Beete, Feta, Avocado und Grünkern dazu Feldsalat Pesto",
+      "description": ""
     },
     {
       "menu": "Menü 2",
-      "title": "Fischragout - Lachs & Seelachs (20,23)",
-      "description": "in Kräuterrahm, mit Reis"
+      "title": "Paniertes-Seelachsfilet (17,19,20)",
+      "description": "mit Kartoffeln und Remouladen-Soße"
     }
   ]
 }
