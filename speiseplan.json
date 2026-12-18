@@ -2,61 +2,51 @@
   "Mo.": [
     {
       "menu": "Menü 1",
-      "title": "Vollkorn Nudeln (17) mit Sonnenblumenhack",
-      "description": "in Zitronen -Pfeffer-Soße (vegan)"
+      "title": "Pizza Margerita oder Gemüse-Pizza (17,23)",
+      "description": ""
     },
     {
       "menu": "Menü 2",
-      "title": "Farfalle-Pasta (17)",
-      "description": "mit Bolognese-Soße (Rind) und Käse (23)"
+      "title": "Flammkuchen-Baguette (17,23)",
+      "description": "mit Speck und Zwiebeln, dazu ein kleiner Salat"
     }
   ],
   "Di.": [
     {
       "menu": "Menü 1",
-      "title": "Cannelloni gefüllt mit Ricotta & Spinat,",
-      "description": "mit Käse überbacken (17,23)"
+      "title": "Milchbar geschlossen",
+      "description": ""
     },
     {
       "menu": "Menü 2",
-      "title": "Christmas-Turkey, Stuffing & Gravy",
-      "description": "mit Kartoffel-Püree (23) und Rosenkohl"
+      "title": "Milchbar geschlossen",
+      "description": ""
     }
   ],
   "Mi.": [
     {
       "menu": "Menü 1",
-      "title": "Rührei",
-      "description": "mit Spinat und Kartoffeln (19,23)"
+      "title": "Wishing everyone a merry Christmas",
+      "description": ""
     },
     {
       "menu": "Menü 2",
-      "title": "Erbsen -Eintopf",
-      "description": "mit Gemüse, Kartoffeln und Brot  (17)"
+      "title": "Your milchbar team",
+      "description": ""
     }
   ],
   "Do.": [
     {
       "menu": "Menü 1",
-      "title": "Grünkohlauflauf (23)",
-      "description": "mit Kartoffeln, mit Bergkäse überbacken"
-    },
-    {
-      "menu": "Menü 2",
-      "title": "Schweine/ Hirsch-Gulasch",
-      "description": "mit Spätzle (17,19) und Grüne Bohnen"
+      "title": "",
+      "description": ""
     }
   ],
   "Fr.": [
     {
       "menu": "Menü 1",
-      "title": "Winter -Gemüse-Bowl (17,23) mit Rote-Beete, Feta, Avocado und Grünkern dazu Feldsalat Pesto",
+      "title": "",
       "description": ""
-    },
-    {
-      "menu": "Menü 2",
-      "title": "Paniertes-Seelachsfilet (17,19,20)",
-      "description": "mit Kartoffeln und Remouladen-Soße"
     }
   ]
 }
